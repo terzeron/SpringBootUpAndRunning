@@ -1,0 +1,8 @@
+management:
+  server:
+    port: 8081
+    address: 127.0.0.1     # localhost 전용
+  endpoints:
+    web:
+      exposure:
+        include: "*"
